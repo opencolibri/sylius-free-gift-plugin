@@ -1,0 +1,10 @@
+opencolibri_sylius_free_gift:
+    form:
+        promotion_action:
+            free_gift: Free gift
+        free_gift_configuration:
+            variant: Gift
+            variant_help: Put in the cart for free while the promotion applies, if it is in stock and sold in the channel.
+            quantity: Quantity
+    ui:
+        free_gift: Free gift

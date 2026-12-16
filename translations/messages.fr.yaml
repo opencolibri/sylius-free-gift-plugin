@@ -1,0 +1,10 @@
+opencolibri_sylius_free_gift:
+    form:
+        promotion_action:
+            free_gift: Produit offert
+        free_gift_configuration:
+            variant: Cadeau
+            variant_help: Ajouté gratuitement au panier tant que la promotion s'applique, s'il est en stock et vendu sur le canal.
+            quantity: Quantité
+    ui:
+        free_gift: Offert
